@@ -1,0 +1,20 @@
+Project 2: House Price Prediction
+Dataset:
+https://www.kaggle.com/competitions/house-prices-advanced-regression-techniques
+
+Objective:
+Predict house prices.
+
+Tasks:
+- Data cleaning and preprocessing done
+- EDA
+- Feature engineering
+- Train models (Linear, Ridge, Lasso, Random Forest, XGBoost)
+- Evaluate using RMSE, MAE, R2
+- Deploy app
+
+Deliverables:
+- Notebook
+- Model
+- App
+
